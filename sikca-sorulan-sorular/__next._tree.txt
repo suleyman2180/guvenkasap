@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/0rb61.2oqx-wo.css","style"]
+:HL["/_next/static/chunks/0xyqgpkvygd7r.css","style"]
+:HL["/_next/static/chunks/02v-eajv44jc3.css","style"]
+:HC["/",""]
+:HL["/logo_white.png","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"sikca-sorulan-sorular","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"_WZ08Ch-mhvLxChDmXJtB"}
