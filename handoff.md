@@ -23,3 +23,10 @@ Repo, `_next/` parçaları ve sayfa başına `index.html` içeren bir Next.js ya
 `sitemap.xml` içindeki yedi adresi önizleme ortamına eşle. Her biri için son URL, HTTP sonucu ve eksik kaynakları kaydet. Bilinmeyen bir yolun 404 verdiğini ve önceki yayın paketine geri dönülebildiğini doğrula.
 
 Bu devirde yalnızca belge değişti. Bulgular seçili dosyaların statik incelemesine dayanıyor. Çalışma zamanı testleri yapılmadı. İşleri kapatırken denenen sürümü, ortamı ve beklenen sonuçla gerçekleşen sonucu kaydet.
+
+## 1 Ocak 2027 — Yayın ve devir durumu
+
+- 31 Aralık'ta sahibin ayrı açık onayıyla [PR #1](https://github.com/suleyman2180/guvenkasap/pull/1) main dalına alındı. İncelenen güncel main: [37eb703](https://github.com/suleyman2180/guvenkasap/commit/37eb703d41ee073097f317e3a980fbad5ee15ef2). Bu devir dalı ayrı, eski yayın paketine dayanan belge dalıdır; eski paketi main'e yeniden yüklemeyin.
+- Main'deki yedi gerçek sayfanın HTML'inde iki telefon (0534 354 69 68 ve 0532 130 85 99), mustafagencaykasap@gmail.com ve 08.00–20.00 çalışma saati 1 Ocak'ta tekrar kontrol edildi; hepsi mevcut. Önceki onaylı doğrulamada 488 statik kontrol ve masaüstü/mobil örnek gezinme yapılmıştı. Bu oturumda yalnız devir dosyası güncellendi.
+- P1 hâlâ engelli: gönderilen paket Next.js derlenmiş çıktısı; güncel main'de düzenlenebilir özgün kaynak, `package.json` veya `next.config` yok. Tam kaynak proje bulunmadan temiz derleme veya derlenmiş dosyaya el ile yama yapılmayacak.
+- P2/P3: önceki sentetik alt dizin ve gezinme kontrolleri tamamlandı; işletmenin canlı cPanel sitesindeki sürüm, bağlantı ve gerçek randevu/WhatsApp işlemleri doğrulanmadı. İletişim bilgileri bu main için onaylı; mevcut canlı yayını değiştirmeden önce kaynağı ve hedefi teyit edin.
